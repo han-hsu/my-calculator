@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="my-calculator-dark.css"> -->
+    <link rel="stylesheet" href="my-calculator-light.css">
+    
+</head>
+<body>
+    <div class="layout">
+        <input id="display-input" type="text" readonly placeholder="0">
+        <input id="output" type="number" readonly>
+        <button class="operator" onclick="clearDisplay()">C</button>
+        <button class="operator" onclick="key(' / ')">/</button>
+        <button class="operator" onclick="key(' * ')">*</button>
+        <button class="operator" onclick="key(' - ')">-</button>
+        <button onclick="key(7)">7</button>
+        <button onclick="key(8)">8</button>
+        <button onclick="key(9)">9</button>
+        <button class="operator" onclick="key(' + ')">+</button>
+        <button onclick="key('4')">4</button>
+        <button onclick="key(5)">5</button>
+        <button onclick="key(6)">6</button>
+        <button class="operator sperical-op" onclick="removeKey()"><</button>
+        <button onclick="key(1)">1</button>
+        <button onclick="key(2)">2</button>
+        <button onclick="key(3)">3</button>
+        <button class="row-2 operator sperical-op" onclick="calculate()">Enter</button>
+        <button class="column-2" onclick="key(0)">0</button>
+        <button onclick="key('.')">.</button>    
+    </div>
+
+    <script src="my-calculator.js"></script>
+    <script src="my-calculator-theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            height: 100vh;
+            background-color: black;
+        }
+        .layout{
+            display: grid;
+            grid-template-columns: repeat(4, 2fr);
+            max-width: fit-content;
+            grid-gap: 10px;
+        }
+
+        input{
+            grid-column: span 4;
+            outline: 0;
+            text-align: right;
+            font-size: 28px;
+            background-color: transparent;
+            border: none;
+            color: white;
+        }
+        
+        #display-input{
+            font-style: italic;
+            font-size: 17px;
+            color: gray;
+            padding-top: 20px;
+            box-shadow: 2px -2px 2px rgba(255, 255, 237, 0.742);
+            border-radius: 5px;
+            padding-right: 15px;
+        }
+
+        #output{
+            padding-bottom: 10px;
+        }
+
+        button{
+            padding: 28px;
+            background-color: black;
+            color: white;
+            font-size: 18px;
+            border: 1px dotted rgba(255, 255, 255, 0.301);
+            border-radius: 16px;
+            box-shadow: -5px 4px 5px rgba(255, 255, 255, 0.338);
+        }
+
+        .operator{
+            background: rgba(233, 100, 100, 0.097); /* Semi-transparent white */
+            backdrop-filter: blur(15px);          /* Frosted glass effect */
+            -webkit-backdrop-filter: blur(10px);  /* Safari support */
+            border-radius: 16px;                  /* Smooth edges */
+            border: 1px solid rgba(255, 255, 255, 0.3); /* Glass edge highlight */
+            box-shadow: -5px 4px -5px rgba(126, 20, 20, 0.112); /* Subtle depth */
+        }
+        .row-2{
+            grid-row : span 2;
+        }
+        .column-2{
+            grid-column: span 2;
+        }
+        
+        button:hover{
+            border: 1px dotted rgb(255, 255, 255);
+            transform: scale(1.035);
+            text-shadow: 0 0 0.65px white;
+            background: rgba(29, 29, 29, 0.177);
+            transition: all 0.2s;
+        }
+        .operator:hover{
+            background: rgba(215, 57, 57, 0.188);
+            transition: all 0.2s;
+        }
+
+        button:active{
+            transform: rotate(360deg);
+            transition: all 0.2s;
+        }
+        
+        #display-input:active{
+            transition: all 0.3s;
+        }
+
+        .sperical-op{
+            background: rgba(107, 30, 30, 0.696);
+            border: 1px dotted rgba(255, 255, 255, 0.637);
+            letter-spacing: 1.8px;
+        }
+
+        .sperical-op:hover{
+            background: rgba(107, 30, 30, 0.977);
+            border: 1px dotted rgba(255, 255, 255, 0.822);
+            transform: all 0.3s;
+        }
