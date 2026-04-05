@@ -10,7 +10,8 @@ body{
 .layout{
     background-color: #f1f2f6;
     display: grid;
-    grid-template-columns: repeat(4, 2fr);
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr 1fr repeat(5, 80px);
     max-width: fit-content;
     grid-gap: 10px;
     padding: 35px;
@@ -49,14 +50,13 @@ button{
     font-size: 20px;
     box-shadow: -5px 4px 5px rgba(2, 2, 2, 0.338);
     border: none;
-    border-radius: 20px;
+    border-radius: 42px;
 }
 
 .operator{
     background: #afb6c9; /* Semi-transparent white */
     backdrop-filter: blur(15px);          /* Frosted glass effect */
     -webkit-backdrop-filter: blur(10px);  /* Safari support */
-    border-radius: 16px;                  /* Smooth edges */
     border: 1px solid rgba(255, 255, 255, 0.3); /* Glass edge highlight */
     box-shadow: -5px 4px -5px rgba(126, 20, 20, 0.112); /* Subtle depth */
 }
@@ -81,7 +81,6 @@ button:hover{
 }
 
 button:active{
-    transform: rotate(360deg);
     transition: all 0.2s;
 }
 
@@ -92,6 +91,7 @@ button:active{
 .sperical-op{
     background-color: #d8780d;
     color: white;
+    border-radius: 32px;
     border: 1px dotted rgba(255, 255, 255, 0.637);
     letter-spacing: 1.8px;
 }
@@ -100,4 +100,39 @@ button:active{
     background: #fa8500e1;
     border: 1px dotted rgba(255, 255, 255, 0.822);
     transform: all 0.3s;
+}
+@media screen and (max-width: 426px){
+    .layout{
+        grid-template-columns: repeat(4, 48px);
+        grid-gap: 6px;
+        grid-template-rows: 1fr 1fr repeat(5, 43px);
+        padding: 20px;
+    }
+    button{
+        font-size: 11px;
+        padding: 5px;
+    }
+
+    .sperical-op{
+        border-radius: 16px;
+    }
+}
+
+@media screen and (min-width: 427px) and (max-width: 786px) {
+    .layout{
+        grid-template-columns: repeat(4, 66px);
+        grid-gap: 10px;
+        grid-template-rows: 1fr 1fr repeat(5, 62px);
+        padding: 28px;
+    }
+
+    button{
+        font-size: 15px;
+        padding: 12px;
+        border-radius: 22px;
+    }
+
+    .sperical-op{
+        border-radius: 21px;
+    }
 }
